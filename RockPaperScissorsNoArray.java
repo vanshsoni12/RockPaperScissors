@@ -1,5 +1,5 @@
 
-    import java.util.Random;
+import java.util.Random;
 import java.util.Scanner;
 
 public class RockPaperScissorsNoArray {
@@ -40,11 +40,9 @@ public class RockPaperScissorsNoArray {
             // Determine winner
             if (userChoice.equals(computerChoice)) {
                 System.out.println("It's a tie!");
-            } else if (
-                (userChoice.equals("rock")     && computerChoice.equals("scissors")) ||
-                (userChoice.equals("paper")    && computerChoice.equals("rock"))     ||
-                (userChoice.equals("scissors") && computerChoice.equals("paper"))
-            ) {
+            } else if ((userChoice.equals("rock") && computerChoice.equals("scissors")) ||
+                    (userChoice.equals("paper") && computerChoice.equals("rock")) ||
+                    (userChoice.equals("scissors") && computerChoice.equals("paper"))) {
                 System.out.println("You win!");
             } else {
                 System.out.println("Computer wins!");
@@ -54,5 +52,3 @@ public class RockPaperScissorsNoArray {
         }
     }
 }
-    
-
